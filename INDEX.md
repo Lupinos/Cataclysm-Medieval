@@ -42,13 +42,13 @@
 | [docs/design/design02_4-绗缝甲与武装衣.md](docs/design/design02_4-%E7%BB%97%E7%BC%9D%E7%94%B2%E4%B8%8E%E6%AD%A6%E8%A3%85%E8%A1%A3.md) | 共 8 种甲下薄垫衣、补片武装衣、独立厚绗缝甲、纹章罩衣及配套软护具规格。 |
 | [docs/design/design02_5-锁甲.md](docs/design/design02_5-%E9%94%81%E7%94%B2.md) | 共 9 种锁甲头颈、锁甲衣、单侧锁甲腿具及前开襟锁板甲衣的等效厚度、重量与累赘规格。 |
 | [docs/design/design03-日常衣物.md](docs/design/design03-%E6%97%A5%E5%B8%B8%E8%A1%A3%E7%89%A9.md) | 逐部位日常衣物、腰带与携行附件、射箭辅助用品及地域衣着与衣甲配装。 |
-| [docs/design/design04-武器.md](docs/design/design04-%E6%AD%A6%E5%99%A8.md) | 武器分类总纲、统一文档结构、物品粒度、构件材料及各类武器选型与使用取舍。 |
-| [docs/design/design04_2-剑与战刀.md](docs/design/design04_2-%E5%89%91%E4%B8%8E%E6%88%98%E5%88%80.md) | 剑、战刀与军刀等具体装备：原型、握持用途、构件材料及携行附件关系。 |
-| [docs/design/design04_3-斧.md](docs/design/design04_3-%E6%96%A7.md) | 战斧、长柄斧与工具斧的具体类型、原型、斧头装柄结构及用途取舍。 |
-| [docs/design/design04_4-锤棍与连枷.md](docs/design/design04_4-%E9%94%A4%E6%A3%8D%E4%B8%8E%E8%BF%9E%E6%9E%B7.md) | 棱锤、战锤、棍棒、长棍与连枷候选：具体类型、构件材料及使用定位。 |
-| [docs/design/design04_5-枪矛与长柄兵器.md](docs/design/design04_5-%E6%9E%AA%E7%9F%9B%E4%B8%8E%E9%95%BF%E6%9F%84%E5%85%B5%E5%99%A8.md) | 枪矛、骑枪及复合长柄兵器：头部结构、柄与连接方式、握持和用途差别。 |
-| [docs/design/design04_6-匕首与短刃.md](docs/design/design04_6-%E5%8C%95%E9%A6%96%E4%B8%8E%E7%9F%AD%E5%88%83.md) | 贴身副武器与日用刀的具体类型、原型、构件材料及独立刀鞘关系。 |
-| [docs/design/design04_7-远程与投掷.md](docs/design/design04_7-%E8%BF%9C%E7%A8%8B%E4%B8%8E%E6%8A%95%E6%8E%B7.md) | 弓弩、投石索、投掷武器与弹药，区分完整武器、独立上弦器与携行附件。 |
+| [docs/design/design04-武器.md](docs/design/design04-%E6%AD%A6%E5%99%A8.md) | 武器体系总纲：物理攻速、伤害、命中、距离、原版技巧、材料变体、稀有度与携行统一标尺。 |
+| [docs/design/design04_2-剑与战刀.md](docs/design/design04_2-%E5%89%91%E4%B8%8E%E6%88%98%E5%88%80.md) | 22 种剑、战刀与军刀的物理量级、伤害命中区间、握持距离、技巧、材料、携行与稀有度规格。 |
+| [docs/design/design04_3-斧.md](docs/design/design04_3-%E6%96%A7.md) | 10 种战斗斧与工具斧的物理量级、伤害命中区间、技巧、工具品质、携行与稀有度规格。 |
+| [docs/design/design04_4-锤棍与连枷.md](docs/design/design04_4-%E9%94%A4%E6%A3%8D%E4%B8%8E%E8%BF%9E%E6%9E%B7.md) | 16 种棍锤、战锤、棍棒、工具锤与连枷的物理量级、伤害命中区间、技巧、工具品质与稀有度规格。 |
+| [docs/design/design04_5-枪矛与长柄兵器.md](docs/design/design04_5-%E6%9E%AA%E7%9F%9B%E4%B8%8E%E9%95%BF%E6%9F%84%E5%85%B5%E5%99%A8.md) | 24 种枪矛、骑枪、复合长柄与农具的物理量级、距离与贴身规则、伤害技巧、工具品质与稀有度规格。 |
+| [docs/design/design04_6-匕首与短刃.md](docs/design/design04_6-%E5%8C%95%E9%A6%96%E4%B8%8E%E7%9F%AD%E5%88%83.md) | 14 种格斗匕首、短剑化短刃与日用刀的物理量级、伤害技巧、工具品质、刀鞘与稀有度规格。 |
+| [docs/design/design04_7-远程与投掷.md](docs/design/design04_7-%E8%BF%9C%E7%A8%8B%E4%B8%8E%E6%8A%95%E6%8E%B7.md) | 参考原版定档的 15 种弓弩与投掷武器、13 种箭矢/弩矢/弹丸弹药及 4 种弩用上弦器配件规格。 |
 | [docs/design/design06-建筑.md](docs/design/design06-%E5%BB%BA%E7%AD%91.md) | 聚居地类型总纲：规模与功能、典型建筑、空间组合及独立野外地点的分类边界。 |
 | [docs/design/design06_1-城镇.md](docs/design/design06_1-%E5%9F%8E%E9%95%87.md) | 集镇、城镇及各类城市的原型、典型民用建筑、公共设施与空间关系。 |
 | [docs/design/design06_2-农村聚居地.md](docs/design/design06_2-%E5%86%9C%E6%9D%91%E8%81%9A%E5%B1%85%E5%9C%B0.md) | 农庄、小村、村庄与庄园聚居地的住宅、农业附屋、公共建筑及经营关系。 |
