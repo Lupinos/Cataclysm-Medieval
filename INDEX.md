@@ -14,7 +14,7 @@
 
 ## 盔甲文档阅读入口
 
-1. [盔甲总设计](docs/design/design02-盔甲.md)：分类、层位、材料、装备关系与地域配装。
+1. [盔甲总设计](docs/design/design02-盔甲.md)：穿戴层位与厚度累赘统一标尺、12 套典型套装、R0–R10 配装与 67 种独立盔甲入口。
 2. 分案：[板甲](docs/design/design02_1-板甲.md)、[布面甲与片甲](docs/design/design02_2-布面甲.md)、[皮甲](docs/design/design02_3-皮甲.md)、[绗缝甲与武装衣](docs/design/design02_4-绗缝甲与武装衣.md)、[锁甲与锁板甲](docs/design/design02_5-锁甲.md)。
 3. [日常衣物与随身装备](docs/design/design03-日常衣物.md)：衣物、携行附件及与武器、盔甲的配装关系。
 4. [服装 JSON 指南](docs/vanilla/guide02_clothing_json.md)与[穿衣分层调研](docs/vanilla/code_clothing_layer_system.md)：现行参考。
@@ -35,12 +35,12 @@
 | 文档位置 | 简介 |
 | --- | --- |
 | [docs/design/design00-清理现代内容.md](docs/design/design00-%E6%B8%85%E7%90%86%E7%8E%B0%E4%BB%A3%E5%86%85%E5%AE%B9.md) | 阶段零：先完成干净中世纪荒野，评估引用图工具、原版快照与工作数据隔离、按保留目标裁剪及逐批入游戏验证。 |
-| [docs/design/design02-盔甲.md](docs/design/design02-%E7%9B%94%E7%94%B2.md) | 盔甲分类、指定层位、材料可选性、独立件与组合关系，以及对应武器目录的地域配装。 |
-| [docs/design/design02_1-板甲.md](docs/design/design02_1-%E6%9D%BF%E7%94%B2.md) | 板甲头颈、躯干及四肢手足的具体形制、分区材料厚度与穿戴组合。 |
-| [docs/design/design02_2-布面甲.md](docs/design/design02_2-%E5%B8%83%E9%9D%A2%E7%94%B2.md) | 板甲衣、布里根丁、杰克甲、鳞甲与札甲，含札片头盔、护颈及躯干主甲定值比较。 |
-| [docs/design/design02_3-皮甲.md](docs/design/design02_3-%E7%9A%AE%E7%94%B2.md) | 硬化皮革与条片加强复合护具：覆盖、材料厚度、内含构件及配装关系。 |
-| [docs/design/design02_4-绗缝甲与武装衣.md](docs/design/design02_4-%E7%BB%97%E7%BC%9D%E7%94%B2%E4%B8%8E%E6%AD%A6%E8%A3%85%E8%A1%A3.md) | 厚型独立织物甲、薄型甲下武装衣与配套软护具的覆盖、分区用料及组合。 |
-| [docs/design/design02_5-锁甲.md](docs/design/design02_5-%E9%94%81%E7%94%B2.md) | 锁甲衣、兜帽、护颈、补片和腿具，附锁板甲；说明环结构、分区与穿戴单位。 |
+| [docs/design/design02-盔甲.md](docs/design/design02-%E7%9B%94%E7%94%B2.md) | 盔甲总纲：层位、防护与累赘统一标尺、材料变体、12 套典型套装蓝图及 R0–R10 配装衔接。 |
+| [docs/design/design02_1-板甲.md](docs/design/design02_1-%E6%9D%BF%E7%94%B2.md) | 共 34 种成形硬板护具（头盔、护颚、胸背甲及单侧肩臂手腿足）的覆盖、厚度、重量与累赘规格。 |
+| [docs/design/design02_2-布面甲.md](docs/design/design02_2-%E5%B8%83%E9%9D%A2%E7%94%B2.md) | 共 10 种板甲衣、布里根丁、杰克甲、铆鳞甲、骑乘札甲及札片头颈护具的规格与平衡梯度。 |
+| [docs/design/design02_3-皮甲.md](docs/design/design02_3-%E7%9A%AE%E7%94%B2.md) | 共 6 种硬化皮革头身护具与钢条复合肢体护具的覆盖、等效厚度、重量、累赘与混搭边界。 |
+| [docs/design/design02_4-绗缝甲与武装衣.md](docs/design/design02_4-%E7%BB%97%E7%BC%9D%E7%94%B2%E4%B8%8E%E6%AD%A6%E8%A3%85%E8%A1%A3.md) | 共 8 种甲下薄垫衣、补片武装衣、独立厚绗缝甲、纹章罩衣及配套软护具规格。 |
+| [docs/design/design02_5-锁甲.md](docs/design/design02_5-%E9%94%81%E7%94%B2.md) | 共 9 种锁甲头颈、锁甲衣、单侧锁甲腿具及前开襟锁板甲衣的等效厚度、重量与累赘规格。 |
 | [docs/design/design03-日常衣物.md](docs/design/design03-%E6%97%A5%E5%B8%B8%E8%A1%A3%E7%89%A9.md) | 逐部位日常衣物、腰带与携行附件、射箭辅助用品及地域衣着与衣甲配装。 |
 | [docs/design/design04-武器.md](docs/design/design04-%E6%AD%A6%E5%99%A8.md) | 武器分类总纲、统一文档结构、物品粒度、构件材料及各类武器选型与使用取舍。 |
 | [docs/design/design04_2-剑与战刀.md](docs/design/design04_2-%E5%89%91%E4%B8%8E%E6%88%98%E5%88%80.md) | 剑、战刀与军刀等具体装备：原型、握持用途、构件材料及携行附件关系。 |
