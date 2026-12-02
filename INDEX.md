@@ -49,14 +49,14 @@
 | [docs/design/design04_5-枪矛与长柄兵器.md](docs/design/design04_5-%E6%9E%AA%E7%9F%9B%E4%B8%8E%E9%95%BF%E6%9F%84%E5%85%B5%E5%99%A8.md) | 24 种枪矛、骑枪、复合长柄与农具的物理量级、距离与贴身规则、伤害技巧、工具品质与稀有度规格。 |
 | [docs/design/design04_6-匕首与短刃.md](docs/design/design04_6-%E5%8C%95%E9%A6%96%E4%B8%8E%E7%9F%AD%E5%88%83.md) | 14 种格斗匕首、短剑化短刃与日用刀的物理量级、伤害技巧、工具品质、刀鞘与稀有度规格。 |
 | [docs/design/design04_7-远程与投掷.md](docs/design/design04_7-%E8%BF%9C%E7%A8%8B%E4%B8%8E%E6%8A%95%E6%8E%B7.md) | 参考原版定档的 15 种弓弩与投掷武器、13 种箭矢/弩矢/弹丸弹药及 4 种弩用上弦器配件规格。 |
-| [docs/design/design06-建筑.md](docs/design/design06-%E5%BB%BA%E7%AD%91.md) | 聚居地类型总纲：规模与功能、典型建筑、空间组合及独立野外地点的分类边界。 |
-| [docs/design/design06_1-城镇.md](docs/design/design06_1-%E5%9F%8E%E9%95%87.md) | 集镇、城镇及各类城市的原型、典型民用建筑、公共设施与空间关系。 |
-| [docs/design/design06_2-农村聚居地.md](docs/design/design06_2-%E5%86%9C%E6%9D%91%E8%81%9A%E5%B1%85%E5%9C%B0.md) | 农庄、小村、村庄与庄园聚居地的住宅、农业附屋、公共建筑及经营关系。 |
-| [docs/design/design06_3-城堡与要塞.md](docs/design/design06_3-%E5%9F%8E%E5%A0%A1%E4%B8%8E%E8%A6%81%E5%A1%9E.md) | 设防庄园、城堡与要塞等类型的防御、居住、驻军、仓储及后勤建筑。 |
-| [docs/design/design06_4-修道院聚居地.md](docs/design/design06_4-%E4%BF%AE%E9%81%93%E9%99%A2%E8%81%9A%E5%B1%85%E5%9C%B0.md) | 修院、修道院庄园与朝圣聚居地的宗教、生活、农业、接待及救济设施。 |
-| [docs/design/design06_5-港口与河港.md](docs/design/design06_5-%E6%B8%AF%E5%8F%A3%E4%B8%8E%E6%B2%B3%E6%B8%AF.md) | 渔村、渡口、河港、海港与商馆区的住宅、加工、仓储、船坊及关税建筑。 |
-| [docs/design/design06_6-矿业与其他生产聚居地.md](docs/design/design06_6-%E7%9F%BF%E4%B8%9A%E4%B8%8E%E5%85%B6%E4%BB%96%E7%94%9F%E4%BA%A7%E8%81%9A%E5%B1%85%E5%9C%B0.md) | 矿业、采石、盐业、林业及专业工坊聚居地的生产、居住与供应设施。 |
-| [docs/design/design06_7-独立建筑与野外地点.md](docs/design/design06_7-%E7%8B%AC%E7%AB%8B%E5%BB%BA%E7%AD%91%E4%B8%8E%E9%87%8E%E5%A4%96%E5%9C%B0%E7%82%B9.md) | 聚居区外的独宅、生产院落、行旅节点、宗教与防御据点、营地及探索变体。 |
+| [docs/design/design06-建筑.md](docs/design/design06-%E5%BB%BA%E7%AD%91.md) | 建筑与聚居地总纲：127 种唯一建筑（294 套骨架）入口、5 档共享 Palette、18 类 nested 模块、44 组物品组、20 套聚居地蓝图与 6 步 JSON 工作流。 |
+| [docs/design/design06_1-城镇.md](docs/design/design06_1-%E5%9F%8E%E9%95%87.md) | 共 40 种城镇建筑（96 套骨架）的体量、楼层、房间分区、Palette、物品组及公共基础设施规格。 |
+| [docs/design/design06_2-农村聚居地.md](docs/design/design06_2-%E5%86%9C%E6%9D%91%E8%81%9A%E5%B1%85%E5%9C%B0.md) | 共 14 种农村与庄园建筑（38 套骨架）的体量、户型结构、Palette、物品组及耕地磨渠配套规格。 |
+| [docs/design/design06_3-城堡与要塞.md](docs/design/design06_3-%E5%9F%8E%E5%A0%A1%E4%B8%8E%E8%A6%81%E5%A1%9E.md) | 共 14 种独立设防据点与城堡/要塞核心 OMT 模块（33 套骨架）的规格、3×3 模块拼装矩阵与防御设施规格。 |
+| [docs/design/design06_4-修道院聚居地.md](docs/design/design06_4-%E4%BF%AE%E9%81%93%E9%99%A2%E8%81%9A%E5%B1%85%E5%9C%B0.md) | 共 9 种独立修院、庄园与大修院模块（18 套骨架）的规格、3×3 模块拼装矩阵、物品组及园圃设施规格。 |
+| [docs/design/design06_5-港口与河港.md](docs/design/design06_5-%E6%B8%AF%E5%8F%A3%E4%B8%8E%E6%B2%B3%E6%B8%AF.md) | 共 9 种滨水住宅、鱼货加工、渡口、货栈、商馆、造船绳帆坊与灯塔（19 套骨架）及岸堤设施规格。 |
+| [docs/design/design06_6-矿业与其他生产聚居地.md](docs/design/design06_6-%E7%9F%BF%E4%B8%9A%E4%B8%8E%E5%85%B6%E4%BB%96%E7%94%9F%E4%BA%A7%E8%81%9A%E5%B1%85%E5%9C%B0.md) | 共 15 种矿采冶炼、采石制盐、伐木烧炭取脂泥炭及陶砖灰玻璃窑业建筑（30 套骨架）与露天生产设施规格。 |
+| [docs/design/design06_7-独立建筑与野外地点.md](docs/design/design06_7-%E7%8B%AC%E7%AB%8B%E5%BB%BA%E7%AD%91%E4%B8%8E%E9%87%8E%E5%A4%96%E5%9C%B0%E7%82%B9.md) | 共 26 种林野住宅、野外农牧园、行旅节点、宗教丧葬与营地废墟（60 套骨架）及跨篇野外复用速查表。 |
 
 ## 现行编写指南与机制参考（vanilla）
 
